@@ -1,6 +1,6 @@
 # Getting started: Copilot and Azure Usage Monitor
 
-An English guide for Windows users, covering the portable v0.3.2 release.
+An English guide for Windows users, covering the portable v0.3.3 release.
 You do not need an AI coding agent or a skill to run the app. The optional
 `az-profile-switch` skill helps you prepare Azure CLI profiles; the app reads the
 profiles, not the skill.

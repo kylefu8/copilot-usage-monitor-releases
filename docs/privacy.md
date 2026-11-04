@@ -4,7 +4,7 @@ This is the full privacy statement. The READMEs carry only a summary.
 
 本文件是完整隐私声明。README 只保留摘要。
 
-Scope: 0.3.2 source. Historical releases differ. See [version scope](getting-started.md).
+Scope: 0.3.3 source. Historical releases differ. See [version scope](getting-started.md).
 
 Normal standalone release startup also maintains a per-user Start menu shortcut
 containing the EXE path, icon and working directory, not usage or sign-in data.
@@ -15,7 +15,7 @@ removing the portable EXE; a later normal launch recreates it.
 目录，不含用量或登录数据，也不改变自启动选项。删除软件时可手动删除该快捷方式；
 以后再次正常启动会重新创建。
 
-适用范围：0.3.2 源码。历史发布的行为不同，详见[版本范围](getting-started.md)。
+适用范围：0.3.3 源码。历史发布的行为不同，详见[版本范围](getting-started.md)。
 
 ## English
 

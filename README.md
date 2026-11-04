@@ -9,18 +9,19 @@ Windows tray monitor for GitHub Copilot enterprise consumption and optional Publ
 
 Made with a red heart by CSS SCIM Mooncake. This is a team-developed utility, not an official Microsoft, GitHub or OpenAI product or a support commitment.
 
-## Current release: v0.3.2
+## Current release: v0.3.3
 
 [Download the latest portable EXE or ZIP](https://github.com/kylefu8/copilot-usage-monitor-releases/releases/latest).
-This release adds a complete offline Azure setup prompt in Settings. Run it in
-Copilot CLI, Agency, Codex or another trusted local command-capable agent, or use
-the standalone English/Chinese profile skills. Includes a Global setup guide,
-manual setup, second-PC checks and an optional test cleanup prompt. Installation
-and sign-in need approval; the app never runs setup commands.
+This patch fixes a tray/UI freeze triggered by repeated position correction of
+a minimized desktop widget. Layout waits until the window is restored, and its
+normal position is preserved. Settings, Copilot sign-in, Azure profile references
+and the update channel stay unchanged. The existing offline Azure setup prompt,
+bilingual skills and setup guides remain available.
 
-新版新增 Azure 完整配置 Prompt，可复制到 Copilot CLI、Agency、Codex 等本机
-Agent 执行；也可使用中英文独立 Skill。补齐英文上手、手动配置、第二台机器
-验证和测试清理说明。安装与登录逐项确认，应用本身不执行配置命令。
+本补丁修复悬浮窗最小化后反复校正位置，导致托盘和整个界面假死的问题。
+最小化时暂停布局，还原后恢复，不把最小化坐标保存为正常位置。设置、
+Copilot 登录态、Azure profile 引用和更新通道不变；原有离线 Azure 配置
+Prompt、中英文独立 Skill 和使用指南继续保留。
 
 ## Screenshots
 
