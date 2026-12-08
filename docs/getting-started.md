@@ -1,6 +1,6 @@
 # Getting started: Copilot and Azure Usage Monitor
 
-An English guide for Windows users, covering the portable v0.3.3 release.
+An English guide for Windows users, covering the portable v0.3.4 release.
 You do not need an AI coding agent or a skill to run the app. The optional
 `az-profile-switch` skill helps you prepare Azure CLI profiles; the app reads the
 profiles, not the skill.
@@ -72,6 +72,19 @@ If WebView2 is missing, use Microsoft's
 
 **Highest** means the largest account utilization percentage, not a budget ratio.
 The Copilot limits come from the service; this app does not change them.
+
+To track a personal quota, enter an amount in USD under **Settings > GitHub Copilot > Reminders**
+and save. Expand **Custom monthly quota (USD)** below the main panel's monthly total. The ring shows the percentage
+used, and the line chart compares remaining quota with an even pace through the UTC month.
+The solid segment connects month start and the latest reading; it does not represent daily
+history. After the first full day, a dotted line projects remaining quota at the current
+average pace. The balance and forecast require complete data for the current UTC month.
+If the summary has no timestamp, every reported account needs a current-month timestamp.
+Leave the field blank to
+disable it. Turn on **Base alerts on custom quota** to apply the same thresholds to total
+Copilot spend versus this target, once per threshold per UTC month. If off or no quota is set,
+alerts use the reported percentages for each enterprise account instead. The local target
+does not change enterprise limits or billing, and never blocks requests. Azure spend is not included.
 
 **Sign in / sign in again** starts or restarts the app sign-in flow. **Sign out and clear** clears this
 app's WebView2 browser profile, not Windows sign-in or Azure CLI authentication.

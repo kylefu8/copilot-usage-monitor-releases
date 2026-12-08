@@ -9,19 +9,17 @@ Windows tray monitor for GitHub Copilot enterprise consumption and optional Publ
 
 Made with a red heart by CSS SCIM Mooncake. This is a team-developed utility, not an official Microsoft, GitHub or OpenAI product or a support commitment.
 
-## Current release: v0.3.3
+## Current release: v0.3.4
 
 [Download the latest portable EXE or ZIP](https://github.com/kylefu8/copilot-usage-monitor-releases/releases/latest).
-This patch fixes a tray/UI freeze triggered by repeated position correction of
-a minimized desktop widget. Layout waits until the window is restored, and its
-normal position is preserved. Settings, Copilot sign-in, Azure profile references
-and the update channel stay unchanged. The existing offline Azure setup prompt,
-bilingual skills and setup guides remain available.
+Set a personal GitHub Copilot monthly quota in USD under **Settings > GitHub
+Copilot > Reminders**. Open the quota card in the main panel to check your
+remaining balance and projected spend through the UTC month. You can also apply
+the 50%, 80%, 90%, and 100% reminders to the personal quota.
 
-本补丁修复悬浮窗最小化后反复校正位置，导致托盘和整个界面假死的问题。
-最小化时暂停布局，还原后恢复，不把最小化坐标保存为正常位置。设置、
-Copilot 登录态、Azure profile 引用和更新通道不变；原有离线 Azure 配置
-Prompt、中英文独立 Skill 和使用指南继续保留。
+在 **设置 → GitHub Copilot → 用量提醒** 填写美元月额度。在主面板展开额度卡片，
+即可查看剩余额度及按 UTC 月份计算的月底预测，也可以启用按个人额度计算的
+50%、80%、90%、100% 用量提醒。
 
 ## Screenshots
 
@@ -114,7 +112,7 @@ Version 0.1.9 and earlier require one manual upgrade to the first configured pub
 
 ## Privacy
 
-Copilot usage and Azure costs remain in application memory; the app does not upload observed usage or install telemetry/disk logging. Preferences, an optional company UPN for sign-in hints, the signed-out choice, widget position and monthly reminder keys are local. Monthly keys may contain the minimum account identity needed to deduplicate alerts. WebView2 retains sign-in cookies and may keep its own cache/history; the original site's authentication and network behavior still apply.
+Copilot usage and Azure costs remain in application memory; the app does not upload observed usage or install telemetry/disk logging. Preferences, the optional personal Copilot quota, an optional company UPN for sign-in hints, the signed-out choice, widget position and monthly reminder keys are local. Monthly keys may contain the minimum account identity needed to deduplicate alerts. WebView2 retains sign-in cookies and may keep its own cache/history; the original site's authentication and network behavior still apply.
 
 Azure profile references, subscriptions, budgets and reminder rules are local. Authentication is managed by Azure CLI. Every CLI child gets an explicit `AZURE_CONFIG_DIR`; the app does not copy credentials, automatically log in, clear caches or change external default subscriptions/clouds. CLI, Windows and WebView2 may write their own caches/diagnostics.
 

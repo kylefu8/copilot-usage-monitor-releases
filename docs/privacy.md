@@ -4,7 +4,7 @@ This is the full privacy statement. The READMEs carry only a summary.
 
 本文件是完整隐私声明。README 只保留摘要。
 
-Scope: 0.3.3 source. Historical releases differ. See [version scope](getting-started.md).
+Scope: 0.3.4 source. Historical releases differ. See [version scope](getting-started.md).
 
 Normal standalone release startup also maintains a per-user Start menu shortcut
 containing the EXE path, icon and working directory, not usage or sign-in data.
@@ -15,7 +15,7 @@ removing the portable EXE; a later normal launch recreates it.
 目录，不含用量或登录数据，也不改变自启动选项。删除软件时可手动删除该快捷方式；
 以后再次正常启动会重新创建。
 
-适用范围：0.3.3 源码。历史发布的行为不同，详见[版本范围](getting-started.md)。
+适用范围：0.3.4 源码。历史发布的行为不同，详见[版本范围](getting-started.md)。
 
 ## English
 
@@ -29,7 +29,7 @@ removing the portable EXE; a later normal launch recreates it.
 
 `app_config_dir/settings.json` — normally `%APPDATA%\com.microsoft.copilot-usage-monitor\settings.json` — stores:
 
-- Preferences, preset thresholds, widget coordinates, quiet-hours settings, the signed-out choice, and the optional UPN hint.
+- Preferences, the optional personal Copilot quota in USD, preset thresholds, widget coordinates, quiet-hours settings, the signed-out choice, and the optional UPN hint.
 - Monthly alert dedup keys (`fired`). A key can contain `name|login`. This is the minimum identity data that per-account monthly reminders need.
 
 `azure-settings.json` separately stores profile references, subscriptions, budgets, reminder rules and period-aware dedup keys, not costs or credentials. CLI credentials stay in the existing Azure CLI directories. Each CLI child receives an explicit `AZURE_CONFIG_DIR`; the app does not change external default subscriptions/clouds, copy credentials, automatically log in or clear caches. CLI itself may refresh authentication or write its own cache/diagnostics.
@@ -92,7 +92,7 @@ remain outside the app and need approval.
 
 `app_config_dir/settings.json`（Windows 通常为 `%APPDATA%\com.microsoft.copilot-usage-monitor\settings.json`）只保存：
 
-- 偏好设置、预设阈值、悬浮窗坐标、勿扰设置、退出偏好和可选的 UPN 提示。
+- 偏好设置、可选的 Copilot 个人额度（USD）、预设阈值、悬浮窗坐标、勿扰设置、退出偏好和可选的 UPN 提示。
 - 月度提醒去重键（`fired`）。键中可能含 `name|login`，这是每账户月度提醒所需的最小身份信息。
 
 `azure-settings.json` 独立保存 profile 引用、订阅、预算、提醒规则和按周期去重键，不含费用或凭据。认证保留在现有 Azure CLI 目录。每个 CLI 子进程显式设置 `AZURE_CONFIG_DIR`；应用不修改外部默认订阅或云、不复制凭据、不自动登录或清除缓存。CLI 自身可能刷新认证或写入缓存、诊断数据。
