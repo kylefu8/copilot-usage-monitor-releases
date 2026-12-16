@@ -5037,10 +5037,10 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-===== cookie 0.18.2 =====
+===== cookie 0.18.3 =====
 License expression: MIT OR Apache-2.0
 Upstream: https://github.com/SergioBenitez/cookie-rs
-Exact published source: https://crates.io/api/v1/crates/cookie/0.18.2/download
+Exact published source: https://crates.io/api/v1/crates/cookie/0.18.3/download
 
 --- LICENSE-APACHE ---
                               Apache License

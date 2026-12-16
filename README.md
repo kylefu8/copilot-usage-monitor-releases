@@ -9,17 +9,17 @@ Windows tray monitor for GitHub Copilot enterprise consumption and optional Publ
 
 Made with a red heart by CSS SCIM Mooncake. This is a team-developed utility, not an official Microsoft, GitHub or OpenAI product or a support commitment.
 
-## Current release: v0.3.4
+## Current release: v0.3.5
 
 [Download the latest portable EXE or ZIP](https://github.com/kylefu8/copilot-usage-monitor-releases/releases/latest).
-Set a personal GitHub Copilot monthly quota in USD under **Settings > GitHub
-Copilot > Reminders**. Open the quota card in the main panel to check your
-remaining balance and projected spend through the UTC month. You can also apply
-the 50%, 80%, 90%, and 100% reminders to the personal quota.
+Choose which GitHub Copilot account details appear in the main panel and
+expanded desktop widget under **Settings > GitHub Copilot > Accounts to display**.
+Totals, personal quota progress, alerts, and the highest-account warning still
+include every account. Includes the `cookie` `0.18.3` security update.
 
-在 **设置 → GitHub Copilot → 用量提醒** 填写美元月额度。在主面板展开额度卡片，
-即可查看剩余额度及按 UTC 月份计算的月底预测，也可以启用按个人额度计算的
-50%、80%、90%、100% 用量提醒。
+在 **设置 → GitHub Copilot → 显示的账户** 可选择主面板和展开的悬浮窗中要显示的
+账户明细；合计用量、个人额度进度、提醒及「最高账户」警示仍包含全部账户。
+同步包含 `cookie` `0.18.3` 依赖安全更新。
 
 ## Screenshots
 
